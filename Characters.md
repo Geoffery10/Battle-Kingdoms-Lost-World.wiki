@@ -1,7 +1,7 @@
 # List of Characters and their info!
 ## Characters
-* [Joker](https://github.com/Geoffery10/Battle-Kingdoms-Lost-World/wiki/_new#joker)
-* [Lucina](https://github.com/Geoffery10/Battle-Kingdoms-Lost-World/wiki/_new#lucina)
+* [Joker](https://github.com/Geoffery10/Battle-Kingdoms-Lost-World/wiki/Characters#joker)
+* [Lucina](https://github.com/Geoffery10/Battle-Kingdoms-Lost-World/wiki/Characters#lucina)
 
 ## Joker
 <img align="center" width="152" height="200" src="https://github.com/Geoffery10/Battle-Kingdoms-Lost-World/blob/master/images/graphics/entitytumbs/joker.png?raw=true">
