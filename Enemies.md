@@ -1,7 +1,7 @@
 # List of Enemies and their info!
 ## Enemies
-* [Jack Frost (Persona)](https://github.com/Geoffery10/Battle-Kingdoms-Lost-World/wiki/Characters#joker)
-* [Bokoblin](https://github.com/Geoffery10/Battle-Kingdoms-Lost-World/wiki/Characters#lucina)
+* [Jack Frost (Persona)](https://github.com/Geoffery10/Battle-Kingdoms-Lost-World/wiki/Enemies#jack-frost-persona)
+* [Bokoblin](https://github.com/Geoffery10/Battle-Kingdoms-Lost-World/wiki/Enemies#bokoblin)
 
 ## Jack Frost (Persona)
 <img align="center" width="170" height="200" src="https://github.com/Geoffery10/Battle-Kingdoms-Lost-World/blob/master/images/graphics/entitytumbs/jack-frost.png?raw=true">
