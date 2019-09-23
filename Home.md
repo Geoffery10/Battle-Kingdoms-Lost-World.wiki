@@ -7,6 +7,7 @@ Battle Kingdoms is a simple turned based RPG similar to the likes of Final Fanta
 
 ## Pages
 * [Characters](https://github.com/Geoffery10/Battle-Kingdoms-Lost-World/wiki/Characters)
+* [Enemies](https://github.com/Geoffery10/Battle-Kingdoms-Lost-World/wiki/Enemies)
 
 ## Project Proposal 
 WIP
