@@ -4,7 +4,7 @@
 * [Lucina](https://github.com/Geoffery10/Battle-Kingdoms-Lost-World/wiki/_new#lucina)
 
 ## Joker
-<img align="center" width="172" height="200" src="https://github.com/Geoffery10/Battle-Kingdoms-Lost-World/blob/master/images/graphics/entitytumbs/joker.png?raw=true">
+<img align="center" width="152" height="200" src="https://github.com/Geoffery10/Battle-Kingdoms-Lost-World/blob/master/images/graphics/entitytumbs/joker.png?raw=true">
 
 ### Info
 Joker is an agile fighter that uses cursed magic attacks with his Persona Arsene! His HP is not especially high.
